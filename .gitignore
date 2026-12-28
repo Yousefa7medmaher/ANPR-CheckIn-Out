@@ -1,0 +1,3 @@
+# Local settings and secrets
+*.env
+.env
